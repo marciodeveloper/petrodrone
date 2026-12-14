@@ -1,18 +1,41 @@
-# Petrodrone — protótipo Serra Dev
+# Petrodrone — landing page cinematográfica V2
 
-Landing page comercial conceitual, estática, em português, baseada no briefing de 13/12/2026. Não é o site oficial da Petrodrone.
+Protótipo comercial conceitual criado pela Serra Dev a partir do briefing de 13/12/2026. **Não é o site oficial da Petrodrone.**
 
-## Visualização
-Abra index.html em um navegador ou sirva o diretório com um servidor HTTP estático. Não há dependências de build.
+## Direção criativa
+- Estética audiovisual dark premium em preto, vermelho e branco.
+- Hero imersivo com movimento lento, parallax de ponteiro, textura de filme, grade técnica e radar animado.
+- Tipografia display Barlow Condensed e texto Manrope.
+- Revelação de conteúdo no scroll, barra de progresso, marquee e microinterações.
+- Galeria editorial com lightbox e créditos, grade de serviços filtrável, narrativa institucional e CTA de orçamento.
+- Layout responsivo para desktop e mobile, menu móvel e suporte a `prefers-reduced-motion`.
+
+## Executar localmente
+Não há build nem dependências npm. Com Python 3:
+```bash
+python3 -m http.server 4173
+```
+Abra http://localhost:4173.
 
 ## GitHub Pages
-Em Settings → Pages, escolha Deploy from a branch → main → / (root) → Save. URL esperada: https://marciodeveloper.github.io/petrodrone/ . O site é público se Pages estiver ativo; noindex não é controle de acesso.
+Configurar em Settings → Pages → Deploy from a branch → `feat/petrodrone-cinematic-v2` (ou `main` após merge) → `/ (root)` → Save. URL prevista após habilitar: https://marciodeveloper.github.io/petrodrone/ . O repositório é público; `noindex` é apenas uma orientação a buscadores e não protege o conteúdo.
 
 ## WhatsApp
-O número exibido é simbólico. A constante WHATSAPP_NUMBER no script de index.html fica vazia e abre o compartilhamento do WhatsApp sem destinatário definido. Após confirmação do cliente, use o número internacional sem + e atualize os textos demonstrativos. Nenhuma mensagem é enviada automaticamente.
+O número real não foi fornecido. Em `app.js`, `WHATSAPP_NUMBER` permanece vazio. Assim, o botão abre o compartilhamento do WhatsApp com uma mensagem pré-preenchida, sem selecionar destinatário nem enviar automaticamente. Após autorização do responsável, preencher com código do país + DDD + número, somente dígitos.
 
-## Conteúdo e créditos
-Logo fornecida no briefing, convertida em WebP dentro de logo.svg. Fotografias externas de Tavelini, Wikimedia Commons, CC BY-SA 4.0, com créditos e fontes na interface; são referências ilustrativas e não trabalhos da Petrodrone. Antes da versão oficial, substituir pelas mídias autorizadas do cliente e validar informações sobre habilitação, prova social e contatos. Não há preços ou prazos inventados.
+## Imagens e direitos
+A logo veio do material fornecido para o protótipo. As três fotografias de Petrópolis são de **Tavelini**, hospedadas no Wikimedia Commons e licenciadas sob **CC BY-SA 4.0**. São referências visuais, não trabalhos da Petrodrone:
+- [Petrópolis, a Catedral e as Montanhas](https://commons.wikimedia.org/wiki/File:Petrópolis,_a_Catedral_e_as_Montanhas.png)
+- [Museu Imperial e Entorno — Vista aérea](https://commons.wikimedia.org/wiki/File:Museu_Imperial_e_Entorno_-_Vista_aérea.jpg)
+- [Catedral de São Pedro de Alcântara e Av. Koeler em Vista Aérea](https://commons.wikimedia.org/wiki/File:Catedral_de_São_Pedro_de_Alcântara_e_Av._Koeler_em_Vista_Aérea.png)
+- [Texto da licença CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-## Interações
-Filtros de serviços, menu responsivo, galeria ampliável, escolha de segmento, composição e cópia de mensagem e CTA WhatsApp. Respeita preferência por movimento reduzido. Fontes e fotos são carregadas externamente; há cores e fontes de fallback.
+As fotos são carregadas externamente do Wikimedia Commons. Para a versão de apresentação ao cliente, substituir por fotos e vídeos originais da Petrodrone, autorizados pelo responsável. Não usar materiais de terceiros como se fossem portfólio próprio.
+
+## Informações a confirmar antes da publicação oficial
+- WhatsApp e demais contatos comerciais.
+- Autorização de uso da marca e da logo em produção.
+- Documentação atual da certificação ANAC/DECEA.
+- Autorização e seleção de vídeos/fotografias reais.
+- Confirmação dos dados de audiência e da referência à entrevista no Tribuna Cast.
+- Área de atendimento, serviços finais, termos e política de privacidade, se houver coleta de dados.
